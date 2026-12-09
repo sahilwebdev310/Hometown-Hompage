@@ -1,13 +1,68 @@
 body{
     margin: 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
 }
 #hero-section{
     text-align: center;
     background-image: url(torshow.jpg);
+    width: 100vw;
     background-size: cover;
-    height: 343px;
-    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
 }
-h1,h4{
-    margin: 0;
+
+#heading{
+    background-color: #1d3557;
+    color: white;
+    font-weight: 700;
+    font-size: 32px;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin-bottom: 0;
+
+}
+#desc{
+    background-color: #45789D;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 19px;
+    padding: 10px 20px;
+    max-width: 400px;
+}
+#activities-title{
+    margin: 100px;
+}
+#activities{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.activities-img{
+    width: 100px;
+    border-radius: 50%;
+}
+#profile-card{
+   margin: 200px auto;    
+    display: flex;
+align-items: center;
+justify-content: space-around;
+    background-color: #A8DADC;
+    width: 600px;
+    height: 300px;
+    border-bottom: 10px solid #1d3557;
+    border-radius: 10px;
+}
+#profile-img{
+  width: 200px;
+  height: 250px;
+  border-radius: 5px;
+  /* margin-left: 20px; */
+}
+#profile-info{
+ width: 150px;
 }
