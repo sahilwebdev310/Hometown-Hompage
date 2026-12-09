@@ -1,0 +1,13 @@
+body{
+    margin: 0;
+}
+#hero-section{
+    text-align: center;
+    background-image: url(torshow.jpg);
+    background-size: cover;
+    height: 343px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1,h4{
+    margin: 0;
+}
